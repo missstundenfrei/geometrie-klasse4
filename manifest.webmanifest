@@ -1,0 +1,17 @@
+{
+  "name": "Würfelwerk",
+  "short_name": "Würfelwerk",
+  "description": "Geometrie üben in der 4. Klasse: Würfelnetze, Würfelgebäude, Kippen im Kopf.",
+  "lang": "de",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfdff",
+  "theme_color": "#ffc93c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
